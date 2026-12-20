@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+output/
+_demo_hrvas.ibi.csv
+
+# 本机打开记录时写下的路径和偏好
+wfdb_recent_local.json
+wfdb_open_prefs.json
+
+# OS
+Thumbs.db
+.DS_Store

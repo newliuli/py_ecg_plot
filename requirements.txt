@@ -1,0 +1,7 @@
+dearpygui
+wfdb
+numpy
+pandas
+scipy
+ecgdatakit[holter,dicom]
+markdown

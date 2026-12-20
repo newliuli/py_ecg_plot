@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "screen": {
+    "active_config_index": 0
+  },
+  "theme": {
+    "active_theme": "light"
+  },
+  "language": "cn",
+  "annotation": {
+    "original_offset_mm": 5.0
+  }
+}

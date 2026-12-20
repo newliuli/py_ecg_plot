@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "active_config_index": 0,
+  "configs": [
+    {
+      "config_name": "default1",
+      "monitor_model": "default1",
+      "physical_resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "diagonal_size_inch": 24.0,
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "dpi": {
+        "x": 96.0,
+        "y": 96.0
+      }
+    },
+    {
+      "config_name": "DELL U2312HM 100%",
+      "monitor_model": "DELL U2312HM",
+      "physical_resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "diagonal_size_inch": 23.0,
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "dpi": {
+        "x": 95,
+        "y": 95
+      }
+    },
+    {
+      "config_name": "U28E590 150%",
+      "monitor_model": "U28E590",
+      "physical_resolution": {
+        "width": 3840,
+        "height": 2160
+      },
+      "diagonal_size_inch": 27.93012809753418,
+      "scale": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "dpi": {
+        "x": 104.90196228027344,
+        "y": 106.0
+      }
+    }
+  ]
+}

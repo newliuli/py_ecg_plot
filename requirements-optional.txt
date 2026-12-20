@@ -1,0 +1,9 @@
+# 可选依赖：装了才启用对应功能，不装不影响主程序打开/浏览/导出原始波形。
+# 安装：pip install -r requirements-optional.txt
+# 或单项：pip install neurokit2
+
+# NeuroKit2：ECG/RESP/PPG 清洗预设（见 ecg_clean.md §12）
+neurokit2
+
+# HRVAS：IBI 检测/替换/去趋势（见 hrvas_helper.md；「处理 → IBI 整理」）
+hrvas @ git+https://github.com/jramshur/HRVAS.git
