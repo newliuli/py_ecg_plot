@@ -12,6 +12,7 @@ __pycache__/
 .idea/
 
 output/
+file_examples/
 _demo_hrvas.ibi.csv
 
 # 本机打开记录时写下的路径和偏好
