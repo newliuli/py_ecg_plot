@@ -21,12 +21,12 @@ python ecg_plot.py
 pip install -r requirements-optional.txt
 ```
 
-| 包 | 装上之后 |
-|----|----------|
-| NeuroKit2 | ECG / RESP / PPG 文献级清洗预设 |
-| hrvas | 「处理 → IBI 整理」 |
+| 包 | 装上之后 | 许可 |
+|----|----------|------|
+| NeuroKit2 | ECG / RESP / PPG 文献级清洗预设 | MIT |
+| hrvas | 「处理 → IBI 整理」 | 上游 README 声明 GPLv3 |
 
-Kit 诊断、监护等基本滤波随核心依赖里的 ecgdatakit 和 SciPy 提供，不依赖上面两项。
+Kit 诊断、监护等基本滤波随核心依赖里的 ecgdatakit 和 SciPy 提供，不依赖上面两项。本仓库不包含、也不分发 HRVAS 源码；安装后才启用 IBI 整理。
 
 ## 功能
 
@@ -73,4 +73,12 @@ Kit 诊断、监护等基本滤波随核心依赖里的 ecgdatakit 和 SciPy 提
 | [neurokit2_helper.md](neurokit2_helper.md) | NeuroKit2 封装 |
 | [hrvas_helper.md](hrvas_helper.md) | HRVAS / IBI |
 | [WFDB 的标记类型.md](WFDB%20的标记类型.md) | WFDB 标记符号 |
+
+## 许可证
+
+本仓库代码以 [MIT](LICENSE) 发布。
+
+[user_guide.md](user_guide.md) 截图中的波形和标记来自 PhysioNet 的 MIT-BIH Arrhythmia Database 记录 `100`，按 [Open Data Commons Attribution License v1.0](https://physionet.org/content/mitdb/view-license/1.0.0/) 使用。来源与引用见该文档「截图数据来源」。
+
+可选依赖 HRVAS 的上游 README 声明为 GPLv3。本仓库不包含、也不分发 HRVAS 源码。
 

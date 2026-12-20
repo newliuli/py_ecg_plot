@@ -14,6 +14,7 @@ __pycache__/
 output/
 file_examples/
 _demo_hrvas.ibi.csv
+online_dbs.txt
 
 # 本机打开记录时写下的路径和偏好
 wfdb_recent_local.json

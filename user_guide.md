@@ -46,9 +46,9 @@ pip install -r requirements-optional.txt
 | NeuroKit2 | 「处理 → 预处理参数」里的 NK 预设 |
 | hrvas | 「处理 → IBI 整理」 |
 
-Kit 的诊断、监护等基本滤波随核心依赖提供。
+Kit 的诊断、监护等基本滤波随核心依赖提供。hrvas 的上游 README 声明为 GPLv3。本仓库不分发该库，安装后才启用 IBI 整理。
 
-下文截图使用 MIT-BIH 记录 `100`（含 `100.hea`、`100.dat`、`100.atr`）。本机若已有该记录，可直接打开。
+下文截图中的波形和标记来自 PhysioNet 公开库 **MIT-BIH Arrhythmia Database** 的记录 `100`（`100.hea`、`100.dat`、`100.atr`）。该库以 [Open Data Commons Attribution License v1.0](https://physionet.org/content/mitdb/view-license/1.0.0/) 发布。本机若已有该记录，可直接打开。来源与引用见文末「截图数据来源」。
 
 ---
 
@@ -81,6 +81,8 @@ Kit 的诊断、监护等基本滤波随核心依赖提供。
 打开示例记录 `100` 后，主界面如下。
 
 ![主界面：菜单、显示工具栏、跳转栏、收起的标记栏、双导联波形](docs/user_guide/01_overview.png)
+
+图中波形为 MIT-BIH Arrhythmia Database 记录 `100` 的 II、V5 导联。
 
 从上到下：
 
@@ -319,3 +321,20 @@ Kit 的诊断、监护等基本滤波随核心依赖提供。
 8. **处理 → 预处理参数…**，在原始和预处理之间切换。
 9. **文件 → 属性**，核对时长、通道和标记来源。
 10. 需要留存时，再用 **文件 → 导出**。
+
+---
+
+## 13. 截图数据来源
+
+本文截图中的心电波形和标记来自：
+
+- 数据库：MIT-BIH Arrhythmia Database，PhysioNet，版本 1.0.0
+- 记录：`100`，导联 II、V5，标注文件 `100.atr`
+- 页面：[https://physionet.org/content/mitdb/1.0.0/](https://physionet.org/content/mitdb/1.0.0/)
+- 许可：[Open Data Commons Attribution License v1.0](https://physionet.org/content/mitdb/view-license/1.0.0/)
+
+引用：
+
+- Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database. IEEE Eng in Med and Biol. 2001;20(3):45-50.
+- Moody G, Mark R. MIT-BIH Arrhythmia Database (version 1.0.0). PhysioNet. 2005. https://doi.org/10.13026/C2F305
+- Goldberger AL, Amaral LAN, Glass L, Hausdorff JM, Ivanov PCh, Mark RG, Mietus JE, Moody GB, Peng C-K, Stanley HE. PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource for Complex Physiologic Signals. Circulation. 2000;101(23):e215-e220.

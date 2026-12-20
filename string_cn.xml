@@ -43,7 +43,6 @@
     <string name="about.013">ECG / RESP / PPG 清洗</string>
     <string name="about.014">IBI 检测、替换、去趋势</string>
     <string name="about.015">依赖库</string>
-    <string name="about.016">许可证见上游仓库</string>
   </group>
   <group name="dialog">
     <string name="dialog.001">记录时长: {0} ~ {1}</string>

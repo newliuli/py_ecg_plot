@@ -43,7 +43,6 @@
     <string name="about.013">ECG / RESP / PPG cleaning</string>
     <string name="about.014">IBI detection, replacement, and detrending</string>
     <string name="about.015">Dependencies</string>
-    <string name="about.016">License: see the upstream repository</string>
   </group>
   <group name="dialog">
     <string name="dialog.001">Record duration: {0} ~ {1}</string>

@@ -139,7 +139,7 @@ def show_file_properties_dialog(rows: list[tuple[str, str]]) -> None:
 ABOUT_DIALOG_TAG = "dialog_about"
 
 
-# (显示名, 许可证, 用途文案 key)。许可证取自已安装包的元数据；NeuroKit2 为上游 MIT。
+# (显示名, 许可证, 用途文案 key)。许可证取自已安装包的元数据；NeuroKit2 为上游 MIT；HRVAS 上游 README 声明 GPLv3。
 _ABOUT_REQUIRED = (
     ("Dear PyGui", "MIT", "about.006"),
     ("WFDB", "MIT", "about.007"),
@@ -151,7 +151,7 @@ _ABOUT_REQUIRED = (
 )
 _ABOUT_OPTIONAL = (
     ("NeuroKit2", "MIT", "about.013"),
-    ("HRVAS", "about.016", "about.014"),
+    ("HRVAS", "GPLv3", "about.014"),
 )
 
 
